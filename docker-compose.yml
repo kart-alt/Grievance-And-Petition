@@ -1,0 +1,39 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - MONGO_URI=mongodb://mongo:27017/grievance
+      - POSTGRES_URL=postgres://app:pass@postgres:5432/grievance_db
+    depends_on:
+      - mongo
+      - postgres
+
+  ml_service:
+    build:
+      context: ./ml_service
+    ports:
+      - "5000:5000"
+    depends_on:
+      - mongo
+
+  postgres:
+    image: postgres:15
+    environment:
+      - POSTGRES_USER=app
+      - POSTGRES_PASSWORD=pass
+      - POSTGRES_DB=grievance_db
+    ports:
+      - "5432:5432"
+
+  mongo:
+    image: mongo:6
+    ports:
+      - "27017:27017"
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"

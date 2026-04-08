@@ -1,0 +1,63 @@
+{
+  "category": {
+    "accuracy": 0.8918918918918919,
+    "precision": 0.8468468468468469,
+    "recall": 0.8918918918918919,
+    "f1": 0.8602316602316602,
+    "classes": [
+      "Environment",
+      "Infrastructure",
+      "Public Safety",
+      "Public Service",
+      "Public Works",
+      "Sanitation",
+      "Transportation",
+      "Utilities"
+    ]
+  },
+  "priority": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "classes": [
+      "critical",
+      "high",
+      "low",
+      "medium"
+    ]
+  },
+  "sentiment": {
+    "accuracy": 0.6486486486486487,
+    "precision": 0.4207450693937181,
+    "recall": 0.6486486486486487,
+    "f1": 0.5104120513956579,
+    "classes": [
+      "negative",
+      "positive",
+      "very_negative"
+    ]
+  },
+  "department": {
+    "accuracy": 0.2702702702702703,
+    "precision": 0.07304601899196493,
+    "recall": 0.2702702702702703,
+    "f1": 0.11500862564692352,
+    "classes": [
+      "Admin",
+      "Culture",
+      "Education",
+      "Environment",
+      "Gas Board",
+      "Health",
+      "Police",
+      "Power Supply",
+      "Public Works",
+      "Sanitation",
+      "Social Welfare",
+      "Traffic",
+      "Transport",
+      "Water Board"
+    ]
+  }
+}
