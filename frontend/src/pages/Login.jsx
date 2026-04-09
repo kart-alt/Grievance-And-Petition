@@ -15,7 +15,6 @@ export default function Login() {
 
   const testCredentials = [
     { email: 'admin@gpms.local', password: 'password123', label: '👨‍💼 Admin User' },
-    { email: 'officer1@gpms.local', password: 'password123', label: '👮 Officer' },
     { email: 'citizen1@example.com', password: 'password123', label: '👤 Citizen' }
   ]
 
